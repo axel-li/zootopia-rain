@@ -20,6 +20,11 @@
 /index.html            书房首页（"故事小街"，入口页）
 /assets/common.css     共享样式（调色板、场景骨架、文字、气泡、浮现系统）
 /assets/story.js       共享引擎 ZStory（见 §6）
+/assets/characters.js  共享角色库 ZCharacters（由 SVG 母版生成）
+/assets/characters/    朱迪、尼克的已确认分层 SVG 母版
+/templates/characters.html  双人母版、表情、姿态与道具示例
+/templates/角色绘制规范.md  新故事绘图规范与接入说明
+/scripts/              角色库构建脚本与姿态/表情源码
 /rain/                 第一夜《动物城的雨》
 /train/                第二夜《慢一点的火车》
 /weather/              第三夜《明天的天气预报》
@@ -57,7 +62,15 @@
 
 ## 5. 视觉规范
 
-**角色色值（六夜统一，勿改）**：
+**绘图基准（已确认，七夜和首页统一）**：
+
+- 保留原来的圆润短身、扁平纯色、无外描边画风；改善轮廓、五官与动作。不要改成长腿形象、粗描边、写实毛发或复杂材质。
+- 新故事先打开 [`templates/characters.html`](templates/characters.html)，并阅读 [`templates/角色绘制规范.md`](templates/角色绘制规范.md)。母版为 `assets/characters/judy.svg` 与 `assets/characters/nick.svg`。
+- 所有角色用共享 `assets/characters.js` 的 `<g data-character="judy|nick" ...>` 标记绘制。可以选表情、背影、剪影、坐姿、迈步和耳型；抱杯、递物、抱盒、盖尾巴等按剧情添加动作与道具。
+- 修改母版或 `scripts/characters-runtime.js` 后运行 `python3 scripts/build-characters.py`。浏览器仍为零依赖，也支持直接打开本地 HTML。
+- `output/` 中的实验稿不作为后续绘画依据；第一版长身描边稿已被否定。
+
+**角色色值（七夜统一，勿改）**：
 - 朱迪：毛 #A6ABBB、耳内 #E9BCCF、紫眼 #6F52BE、警服 #2B3556、袖 #B8C6E4、徽章 #E8B54A
 - 尼克：毛 #DB6E38、耳尖 #4A2C1C、口鼻/脸颊 #F2E3C8、绿眯眯眼 #6E9E55、衬衫 #B3C28E、领带 #2E3A5C、牛仔裤 #3E4A6B、尾巴尖奶白
 - 配角先例：老山羊（卖汁/修鞋）、老犰狳（预报员）、小鹿珍（同期同事，名字是"珍"，称呼是"小鹿"）、牛局长（只用剪影+双角）
@@ -98,6 +111,7 @@
 1. 先按 §4 流程出文字稿并请用户终审
 2. 复制某个近期的夜（推荐 `/missing/` 或 `/evidence/`）作为模板 → 新文件夹按题意取名
 3. 改：场景文字与插画、`ZStory.init` 的 `storyId` 和 `audio`（新调性+风格）、封面徽记"第七夜"、footer"第 七 夜 · 完"
+   插画先使用 §5 的角色母版，按剧情选择表情、耳型、朝向和姿态；在 `story.js` 前加载 `../assets/characters.js`，不要另起一套角色画法。
 4. 互动 finale 自写在本页 `<script>` 里（惯例：**亲手把坏的变好**，终态浮现尾声两行，参考已有六种）
 5. 首页 `index.html`：`STORIES` 数组加一行 `{id,url}`，`MOTIF` 加该夜的窗内小图标（cream 色简笔）
 6. 按 §9 QA → push → 线上验证
@@ -141,7 +155,7 @@ git add -A && git commit -m "night N: ..." && git push
 - **先审文字稿再写代码**，稿子通常要改 1-3 轮（方向：更紧凑、更不说教、多感悟少道理）
 - 会心一笑的幽默受欢迎；直白的道理会被打回
 - UI 要求严格：push 前必须仔细检查（文字重叠/图像美观/风格一致/是否有 bug），他会逐页看
-- 角色形象贴近原动画（他发过剧照做基准，复刻后的色值体系见 §5）
+- 角色保留原动画的识别特征和 §5 配色；画法以已确认的圆润扁平母版为准。用户明确要求保持旧故事画风，只画得更好看，不接受长身描边或写实方向。
 - 命名敏感示例：小鹿的称呼是"小鹿"，名字是"珍"（曾误把称呼也改掉被要求回滚）
 
 ## 12. 接下来可写什么

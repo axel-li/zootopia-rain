@@ -218,25 +218,11 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <rect x="194" y="212" width="10" height="60" fill="#3a2c24"/>
       <rect x="306" y="212" width="10" height="60" fill="#3a2c24"/>
       <!-- 朱迪（左桌，被打回的报告+红圈） -->
-      <g>
-        <ellipse cx="80" cy="176" rx="20" ry="20" fill="#2B3556"/>
-        <circle cx="80" cy="148" r="15" fill="#A6ABBB"/>
-        <ellipse cx="74" cy="131" rx="5" ry="14" transform="rotate(-8 74 131)" fill="#A6ABBB"/>
-        <ellipse cx="86" cy="130" rx="5" ry="14" transform="rotate(8 86 130)" fill="#A6ABBB"/>
-        <ellipse cx="74" cy="133" rx="2.6" ry="9.6" transform="rotate(-8 74 133)" fill="#E9BCCF"/>
-        <ellipse cx="86" cy="132" rx="2.6" ry="9.6" transform="rotate(8 86 132)" fill="#E9BCCF"/>
-        <ellipse cx="74" cy="146" rx="6.2" ry="4.2" fill="#CDD1DC"/>
-        <ellipse cx="74" cy="145" rx="3.7" ry="4.1" fill="#6F52BE"/>
-        <ellipse cx="85" cy="145" rx="3.7" ry="4.1" fill="#6F52BE"/>
-        <circle cx="74" cy="146.4" r="1.6" fill="#2A2140"/>
-        <circle cx="85" cy="146.4" r="1.6" fill="#2A2140"/>
-        <path d="M70 137.5 Q74 136 78 137.5 M81 137.5 Q85 136 89 137.5" stroke="#6A7080" stroke-width="1.3" fill="none" stroke-linecap="round"/>
-        <!-- 打回的报告+红圈 -->
-        <g transform="rotate(-3 40 194)">
-          <rect x="26" y="186" width="30" height="20" rx="2" fill="#e9e2cf"/>
-          <circle cx="44" cy="196" r="7" fill="none" stroke="#c05a52" stroke-width="2.4"/>
-        </g>
-      </g>
+      <!-- 坐在桌后：下半身由桌面遮挡，头身分开沿用同一角色模板 -->
+      <defs><clipPath id="evidence-report-seat"><rect x="20" y="50" width="150" height="150"/></clipPath></defs>
+      <g clip-path="url(#evidence-report-seat)"><g data-character="judy" data-part="body" transform="translate(35 84) scale(.6)" data-pose="sit"></g></g>
+      <g data-character="judy" data-part="head" transform="translate(42.500 94.500) scale(.5)" data-expression="worried" data-look="down" data-ears="droop"></g>
+      <g transform="rotate(-3 40 194)"><rect x="26" y="186" width="30" height="20" rx="2" fill="#e9e2cf"/><circle cx="44" cy="196" r="7" fill="none" stroke="#c05a52" stroke-width="2.4"/></g>
       <!-- 小鹿珍（右桌，一次通过） -->
       <g>
         <ellipse cx="240" cy="178" rx="19" ry="19" fill="#C8A27C"/>
@@ -335,46 +321,13 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <rect x="66" y="170" width="230" height="52" rx="14" fill="#3d5a5e"/>
       <rect x="74" y="156" width="214" height="36" rx="12" fill="#47696e"/>
       <!-- 目瞪口呆的朱迪 -->
-      <g>
-        <ellipse cx="140" cy="200" rx="21" ry="21" fill="#2B3556"/>
-        <circle cx="140" cy="164" r="17" fill="#A6ABBB"/>
-        <ellipse cx="134" cy="146" rx="5.4" ry="15" transform="rotate(-6 134 146)" fill="#A6ABBB"/>
-        <ellipse cx="146" cy="145" rx="5.4" ry="15" transform="rotate(6 146 145)" fill="#A6ABBB"/>
-        <ellipse cx="134" cy="148" rx="2.7" ry="10" transform="rotate(-6 134 148)" fill="#E9BCCF"/>
-        <ellipse cx="146" cy="147" rx="2.7" ry="10" transform="rotate(6 146 147)" fill="#E9BCCF"/>
-        <ellipse cx="140" cy="162" rx="8.6" ry="5.4" fill="#CDD1DC"/>
-        <!-- 惊讶圆眼 -->
-        <circle cx="133.5" cy="160" r="4.4" fill="#6F52BE"/>
-        <circle cx="146.5" cy="160" r="4.4" fill="#6F52BE"/>
-        <circle cx="133.5" cy="160" r="1.4" fill="#fff" opacity=".9"/>
-        <circle cx="146.5" cy="160" r="1.4" fill="#fff" opacity=".9"/>
-        <circle cx="133.5" cy="161.8" r="1.8" fill="#2A2140"/>
-        <circle cx="146.5" cy="161.8" r="1.8" fill="#2A2140"/>
-        <!-- 张成 O 的嘴 -->
-        <ellipse cx="140" cy="173" rx="3.4" ry="4.4" fill="#C4708A"/>
-        <!-- 摊开的证据本 -->
-        <g transform="rotate(-6 190 208)">
-          <rect x="168" y="198" width="46" height="22" rx="3" fill="#5c3f28"/>
-          <rect x="168" y="198" width="20" height="22" rx="2" fill="#f2e8d0" opacity=".2"/>
-        </g>
-      </g>
+      <g data-character="judy" transform="translate(99.500 108.060) scale(0.54)" data-pose="sit" data-expression="surprised" data-look="right"></g>
+      <g transform="rotate(-6 190 208)"><rect x="168" y="198" width="46" height="22" rx="3" fill="#5c3f28"/><rect x="168" y="198" width="20" height="22" rx="2" fill="#f2e8d0" opacity=".2"/></g>
       <!-- 尼克与他的计数纸 -->
-      <g>
-        <ellipse cx="250" cy="198" rx="24" ry="22" fill="#B3C28E"/>
-        <path d="M244 180 L250 190 L256 180 Z" fill="#F2E3C8"/>
-        <path d="M248 186 L252 186 L253.5 202 L250 205 L246.5 202 Z" fill="#2E3A5C"/>
-        <circle cx="250" cy="172" r="19" fill="#DB6E38"/>
-        <path d="M240 162 L234 146 L250 158 Z" fill="#DB6E38"/>
-        <path d="M260 160 L268 145 L251 157 Z" fill="#DB6E38"/>
-        <path d="M239 165 L232 150 L247 160 Z" fill="#4A2C1C"/>
-        <path d="M261 163 L269 148 L254 159 Z" fill="#4A2C1C"/>
-        <path d="M239 170 A4.8 4.8 0 0 0 248.6 170 Z" fill="#6E9E55"/>
-        <path d="M251.4 170 A4.8 4.8 0 0 0 261 170 Z" fill="#6E9E55"/>
-        <circle cx="243.8" cy="171.5" r="1.7" fill="#2E2016"/>
-        <circle cx="256.2" cy="171.5" r="1.7" fill="#2E2016"/>
-        <path d="M244 180 Q250 182.5 256 180" stroke="#4E3430" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-        <!-- 举着的小计数纸（正字） -->
-        <path d="M230 194 Q224 190 218 184" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <g data-character="nick" transform="translate(209.680 120.720) scale(0.48)" data-pose="sit" data-hands="hidden" data-look="left"></g>
+      <!-- 举着的小计数纸（正字） -->
+        <path d="M233 193 Q229 190 227 188" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M227 188 L224 184" stroke="#DB6E38" stroke-width="5" fill="none" stroke-linecap="round"/>
         <g transform="rotate(-10 208 176)">
           <rect x="192" y="162" width="34" height="26" rx="2" fill="#e9e2cf"/>
           <g stroke="#5f6d99" stroke-width="1.8" stroke-linecap="round">
@@ -383,7 +336,11 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
             <line x1="199" y1="182" x2="219" y2="182"/>
           </g>
         </g>
-      </g>
+      <!-- 一手握住纸角，另一手弯回胸前，和身后尾巴错开 -->
+      <circle cx="225" cy="185" r="3.4" fill="#DB6E38"/>
+      <path d="M265 191 Q274 193 273 198" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M273 198 Q269 203 261 201" stroke="#DB6E38" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="259" cy="200" rx="3.6" ry="3.2" fill="#DB6E38"/>
       <!-- 桌角小复印机（被局长偏爱的） -->
       <g>
         <rect x="310" y="206" width="52" height="34" rx="4" fill="#8d92ab"/>
@@ -422,7 +379,7 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
           <line x1="108" y1="102" x2="126" y2="102"/><line x1="117" y1="94" x2="117" y2="110"/><line x1="108" y1="110" x2="126" y2="94"/>
           <line x1="140" y1="102" x2="158" y2="102"/><line x1="149" y1="94" x2="149" y2="110"/><line x1="140" y1="110" x2="158" y2="94"/>
           <line x1="108" y1="136" x2="126" y2="136"/><line x1="117" y1="128" x2="117" y2="144"/><line x1="108" y1="144" x2="126" y2="128"/>
-          <line x1="140" y1="136" x2="158" y2="136"/><line x1="149" y1="128" x2="149" y2="144"/><line x1="140" y1="144" x2="158" y1="128"/>
+          <line x1="140" y1="136" x2="158" y2="136"/><line x1="149" y1="128" x2="149" y2="144"/><line x1="140" y1="144" x2="158" y2="128"/>
           <line x1="108" y1="170" x2="126" y2="170"/><line x1="117" y1="162" x2="117" y2="178"/><line x1="108" y1="178" x2="126" y2="162"/>
           <line x1="140" y1="170" x2="158" y2="170"/><line x1="149" y1="162" x2="149" y2="178"/><line x1="140" y1="178" x2="158" y2="162"/>
           <line x1="108" y1="204" x2="126" y2="204"/><line x1="117" y1="196" x2="117" y2="212"/><line x1="108" y1="212" x2="126" y2="196"/>
@@ -440,10 +397,7 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <line x1="190" y1="30" x2="190" y2="246" stroke="#8a6a4e" stroke-width="4"/>
       </g>
       <!-- 尼克指着的爪 -->
-      <g>
-        <path d="M330 118 Q314 116 304 108" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="301" cy="106" r="5" fill="#DB6E38"/>
-      </g>
+      <g><path d="M330 118 Q315 117 306 110" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M308 107 Q305 102 300 103 L294 100 Q291 100 292 103 L299 108 Q295 110 298 113 Q304 116 308 111Z" fill="#DB6E38"/></g>
     </svg>
   </div>
 </section>
@@ -486,22 +440,11 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
           <rect x="132" y="168" width="56" height="26" rx="3" fill="#f2e8d0" opacity=".16"/>
         </g>
         <!-- 朱迪专注的背影 -->
-        <g>
-          <ellipse cx="176" cy="166" rx="26" ry="26" fill="#2B3556"/>
-          <circle cx="176" cy="128" r="19" fill="#A6ABBB"/>
-          <ellipse cx="168" cy="105" rx="6" ry="19" transform="rotate(-6 168 105)" fill="#A6ABBB"/>
-          <ellipse cx="184" cy="104" rx="6" ry="19" transform="rotate(6 184 104)" fill="#A6ABBB"/>
-          <ellipse cx="168" cy="108" rx="3" ry="13" transform="rotate(-6 168 108)" fill="#E9BCCF"/>
-          <ellipse cx="184" cy="107" rx="3" ry="13" transform="rotate(6 184 107)" fill="#E9BCCF"/>
-          <!-- 低头看卷宗 -->
-          <circle cx="169" cy="126" r="4.6" fill="#6F52BE"/>
-          <circle cx="183" cy="126" r="4.6" fill="#6F52BE"/>
-          <circle cx="169" cy="127.8" r="1.9" fill="#2A2140"/>
-          <circle cx="183" cy="127.8" r="1.9" fill="#2A2140"/>
-          <!-- 手扶着卷宗 -->
-          <path d="M148 172 Q136 180 138 192" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/>
-          <circle cx="139" cy="194" r="4.6" fill="#A6ABBB"/>
-        </g>
+        <!-- 身体在桌面后，双手仍落在卷宗上 -->
+        <defs><clipPath id="evidence-focus-seat"><rect x="100" y="60" width="130" height="136"/></clipPath></defs>
+        <g clip-path="url(#evidence-focus-seat)"><g data-character="judy" data-part="body" transform="translate(125 57) scale(.68)" data-pose="sit" data-view="back" data-hands="hidden"></g></g>
+        <g data-character="judy" data-part="head" transform="translate(131 64.4) scale(.6)" data-view="back"></g>
+        <path d="M157 162 Q141 173 138 190" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M136 187 Q132 190 136 195 Q142 198 145 193 Q145 189 140 187Z" fill="#A6ABBB"/><path d="M194 162 Q203 173 190 181" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="189" cy="182" r="4.4" fill="#A6ABBB"/>
         <rect x="0" y="270" width="420" height="10" fill="#10131f"/>
       </svg>
     </div>
@@ -545,20 +488,9 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <rect x="52" y="209" width="11" height="60" fill="#3a2c24"/>
       <rect x="318" y="209" width="11" height="60" fill="#3a2c24"/>
       <!-- 朱迪坐在桌前（愣住） -->
-      <g>
-        <ellipse cx="150" cy="172" rx="22" ry="22" fill="#2B3556"/>
-        <circle cx="150" cy="136" r="17" fill="#A6ABBB"/>
-        <ellipse cx="143" cy="118" rx="5.4" ry="15" transform="rotate(-6 143 118)" fill="#A6ABBB"/>
-        <ellipse cx="157" cy="117" rx="5.4" ry="15" transform="rotate(6 157 117)" fill="#A6ABBB"/>
-        <ellipse cx="143" cy="121" rx="2.7" ry="10" transform="rotate(-6 143 121)" fill="#E9BCCF"/>
-        <ellipse cx="157" cy="120" rx="2.7" ry="10" transform="rotate(6 157 120)" fill="#E9BCCF"/>
-        <ellipse cx="150" cy="134" rx="8.6" ry="5.4" fill="#CDD1DC"/>
-        <circle cx="143.5" cy="132" r="4.2" fill="#6F52BE"/>
-        <circle cx="156.5" cy="132" r="4.2" fill="#6F52BE"/>
-        <circle cx="143.5" cy="133.7" r="1.7" fill="#2A2140"/>
-        <circle cx="156.5" cy="133.7" r="1.7" fill="#2A2140"/>
-        <path d="M146 145 Q150 147 154 145" stroke="#5A6070" stroke-width="1.3" fill="none" stroke-linecap="round"/>
-      </g>
+      <defs><clipPath id="evidence-recognition-seat"><rect x="100" y="60" width="100" height="136"/></clipPath></defs>
+      <g clip-path="url(#evidence-recognition-seat)"><g data-character="judy" data-part="body" transform="translate(97.5 54) scale(.7)" data-pose="sit"></g></g>
+      <g data-character="judy" data-part="head" transform="translate(107.25 74.44) scale(.57)" data-expression="surprised" data-look="right"></g>
       <!-- 怯生生的梅 -->
       <g>
         <ellipse cx="262" cy="178" rx="20" ry="19" fill="#C8A27C"/>
@@ -647,6 +579,7 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
 </footer>
 </main>
 
+<script src="../assets/characters.js"></script>
 <script src="../assets/story.js"></script>
 <script>
 /* 本页专属：专注模式 —— 点破飘着的比较泡泡 */

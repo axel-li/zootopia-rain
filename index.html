@@ -73,6 +73,7 @@
 </section>
 </main>
 
+<script src="assets/characters.js"></script>
 <script src="assets/story.js"></script>
 <script>
 /* ============================================================
@@ -159,21 +160,17 @@ function treeSVG(x,y){
     else s+=treeSVG(x,y);
   });
 
-  /* 第一座屋顶上的两个小家伙 */
+  /* 第一座屋顶：沿用已确认的角色母版，背影并肩坐着。 */
   s+='<g><circle cx="60" cy="30" r="2" fill="#fff" opacity=".6"/><circle cx="128" cy="22" r="1.7" fill="#fff" opacity=".5"/>'
-    +'<g transform="rotate(-7 80 40)"><ellipse cx="80" cy="40" rx="3.2" ry="9.5" fill="#A6ABBB"/><ellipse cx="80" cy="42" rx="1.7" ry="6.5" fill="#E9BCCF"/></g>'
-    +'<g transform="rotate(7 92 40)"><ellipse cx="92" cy="40" rx="3.2" ry="9.5" fill="#A6ABBB"/><ellipse cx="92" cy="42" rx="1.7" ry="6.5" fill="#E9BCCF"/></g>'
-    +'<circle cx="86" cy="55" r="7" fill="#A6ABBB"/><ellipse cx="86" cy="68" rx="9" ry="9.5" fill="#2B3556"/>'
-    +'<g transform="rotate(-14 106 39)"><ellipse cx="106" cy="39" rx="3.6" ry="8.5" fill="#DB6E38"/><ellipse cx="105.6" cy="32" rx="2.9" ry="2.6" fill="#4A2C1C"/></g>'
-    +'<g transform="rotate(14 120 39)"><ellipse cx="120" cy="39" rx="3.6" ry="8.5" fill="#DB6E38"/><ellipse cx="120.4" cy="32" rx="2.9" ry="2.6" fill="#4A2C1C"/></g>'
-    +'<circle cx="113" cy="56" r="8" fill="#DB6E38"/><ellipse cx="115" cy="70" rx="10.5" ry="9.5" fill="#B3C28E"/>'
-    +'<path d="M127 72 Q141 68 145 57 Q149 68 140 76 Q130 80 122 75 Z" fill="#DB6E38"/><ellipse cx="144" cy="59" rx="4.6" ry="4.2" fill="#F2E3C8"/></g>';
+    +'<g data-character="judy" data-view="back" data-pose="sit" transform="translate(68 27.4) scale(.24)"></g>'
+    +'<g data-character="nick" data-view="back" data-pose="sit" transform="translate(91.5 20.9) scale(.28)"></g></g>';
 
   /* 街道地面 */
   s+='<rect x="0" y="'+(44+rows*150)+'" width="380" height="56" fill="#12161f"/>';
   s+='<rect x="0" y="'+(44+rows*150)+'" width="380" height="6" fill="#1a2036"/>';
 
   street.innerHTML=s;
+  ZCharacters.render(street);
   street.setAttribute("viewBox","0 0 380 "+H);
 })();
 

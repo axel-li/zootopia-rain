@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" fill="none" role="img" aria-label="尼克 · 已确认的角色母版">
+  <g data-layer="shadow">
+    <ellipse cx="86" cy="211" rx="47" ry="6" fill="#101526" opacity=".5" />
+  </g>
+  <g data-layer="tail">
+    <path d="M108 188 C128 201 151 204 165 192 C181 179 185 156 174 140 C174 162 155 186 132 187 C122 188 116 183 111 179Z" fill="#DB6E38" />
+    <path d="M165 165 Q173 153 174 140 C181 150 182 164 178 176 Q171 175 164 170Z" fill="#F2E3C8" />
+  </g>
+  <g data-layer="legs">
+    <path d="M56 180 Q52 194 55 205 L75 205 L80 183Z" fill="#3E4A6B" />
+    <path d="M84 183 L91 205 L111 205 Q113 190 106 178Z" fill="#3E4A6B" />
+    <path d="M56 201 Q46 203 44 208 Q43 214 61 213 Q73 213 75 207 L74 202Z" fill="#4A3226" />
+    <path d="M92 201 L91 208 Q94 214 110 213 Q122 213 120 208 Q118 204 109 201Z" fill="#4A3226" />
+  </g>
+  <g data-layer="body">
+    <path d="M62 131 C47 136 41 154 45 177 C47 195 113 198 118 178 C124 156 119 139 105 133 C94 128 74 128 62 131Z" fill="#B3C28E" />
+  </g>
+  <g data-layer="arms">
+    <path d="M53 143 Q35 150 39 162" stroke="#B3C28E" stroke-width="14" stroke-linecap="round" />
+    <path d="M112 143 Q132 144 136 155" stroke="#B3C28E" stroke-width="14" stroke-linecap="round" />
+    <path d="M39 165 Q36 175 49 181" stroke="#DB6E38" stroke-width="9" stroke-linecap="round" />
+    <path d="M136 159 Q138 168 126 171" stroke="#DB6E38" stroke-width="9" stroke-linecap="round" />
+    <path d="M33 161 Q39 164 45 160 M130 157 Q136 160 142 156" stroke="#98A873" stroke-width="2.5" stroke-linecap="round" />
+    <ellipse cx="50" cy="181" rx="6.3" ry="5.6" fill="#DB6E38" />
+    <ellipse cx="125" cy="172" rx="6.3" ry="5.6" fill="#DB6E38" />
+  </g>
+  <g data-layer="clothes">
+    <path d="M70 131 L84 145 L96 131Z" fill="#F2E3C8" />
+    <path d="M68 132 L82 143 L76 149 L63 136Z" fill="#98A873" />
+    <path d="M99 132 L86 143 L92 149 L105 136Z" fill="#98A873" />
+    <path d="M82 142 L87 142 L90 148 L87 152 L91 177 L85 183 L79 178 L82 152 L79 148Z" fill="#2E3A5C" />
+  </g>
+  <g data-layer="ears">
+    <path d="M55 86 Q44 72 42 46 Q59 53 72 74Z" fill="#DB6E38" />
+    <path d="M49 62 Q45 55 42 46 Q54 50 61 57 L58 66Z" fill="#4A2C1C" />
+    <path d="M52 67 L60 81 L65 77Z" fill="#F2E3C8" data-ear-inner="true" />
+    <path d="M96 76 Q108 57 126 48 Q123 72 112 88Z" fill="#DB6E38" />
+    <path d="M110 59 Q118 52 126 48 Q125 58 121 67 L112 67Z" fill="#4A2C1C" />
+    <path d="M104 79 L115 67 L111 83Z" fill="#F2E3C8" data-ear-inner="true" />
+  </g>
+  <g data-layer="head">
+    <path d="M84 71 C65 70 49 82 47 99 C45 116 60 132 82 134 C104 135 122 120 121 102 C120 84 105 72 84 71Z" fill="#DB6E38" />
+  </g>
+  <g data-layer="muzzle">
+    <path d="M50 109 Q57 105 64 107 Q72 111 81 111 Q94 112 104 106 Q114 104 122 108 Q120 117 108 121 C102 130 87 134 76 131 Q60 130 56 120 Q46 118 44 113Z" fill="#F2E3C8" />
+  </g>
+  <g data-layer="eyes">
+    <path d="M57 95 Q65 92 74 95 C74 111 57 111 57 95Z" fill="#6E9E55" />
+    <path d="M89 94 Q98 91 107 94 C107 109 89 110 89 94Z" fill="#6E9E55" />
+    <path d="M57 95 Q65 93 74 95 M89 94 Q98 92 107 94" stroke="#9C4E2E" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <g data-layer="pupils">
+    <ellipse cx="65" cy="100" rx="3" ry="4.2" fill="#2E2016" />
+    <ellipse cx="97" cy="99" rx="3" ry="4.2" fill="#2E2016" />
+    <circle cx="64" cy="97" r="1.25" fill="#E5EDD2" />
+    <circle cx="96" cy="96" r="1.25" fill="#E5EDD2" />
+  </g>
+  <g data-layer="brows">
+    <path d="M57 84 Q64 81 71 84 M93 82 Q101 77 108 81" stroke="#A85230" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+  <g data-layer="nose">
+    <path d="M75 111 Q81 107 87 111 Q86 116 81 117 Q76 116 75 111Z" fill="#4E3430" />
+  </g>
+  <g data-layer="mouth">
+    <path d="M72 123 Q83 128 96 118" stroke="#6D4937" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+</svg>

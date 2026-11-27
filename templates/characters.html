@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主角绘制参考 · 动物城睡前故事</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161b2e;color:#ece5d3;font:15px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1000px;margin:auto;padding:40px 22px 70px}h1,h2{font-family:"Songti SC",serif;font-weight:400;letter-spacing:.12em}h1{font-size:30px}h2{margin-top:45px;font-size:23px}p{color:#aeb3c5;max-width:48em}a{color:#f4b860}.lead{border-radius:18px;background:#1b2035}.lead svg{display:block;width:100%;max-height:490px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{margin:0;background:#1b2035;border-radius:14px;padding:12px;text-align:center}.card svg{width:100%;height:200px;display:block}.card figcaption{color:#c8cbd7;font-size:14px}.scene{background:#282234;border-radius:16px}.scene svg{width:100%;display:block;max-height:380px}pre{background:#101526;padding:18px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;color:#bec8df;font:12px/1.8 ui-monospace,monospace}.note{font-size:13px}footer{margin-top:50px;color:#8d92ab;font-size:13px}@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.card svg{height:180px}main{padding:25px 16px}h1{font-size:25px}}
+</style>
+</head>
+<body><main>
+<a href="../">◂ 故事小街</a>
+<h1>两个小家伙的绘制参考</h1>
+<p>圆润短身、扁平纯色、无外描边。人物的脸型和配色保持一致，表情与动作跟着故事变化。</p>
+<div class="lead"><svg viewBox="0 0 600 300" role="img" aria-label="朱迪与尼克标准角色形象">
+<g data-character="judy" data-shadow="true" transform="translate(83 36)"></g>
+<g data-character="nick" data-shadow="true" transform="translate(320 36)"></g>
+<text x="158" y="280" text-anchor="middle" fill="#ece5d3" font-size="16">朱迪</text><text x="404" y="280" text-anchor="middle" fill="#ece5d3" font-size="16">尼克</text>
+</svg></div>
+<h2>同一张脸，不同的心情</h2><div class="grid" id="expressions"></div>
+<h2>姿态与朝向</h2><div class="grid" id="poses"></div>
+<h2>道具要跟着动作</h2>
+<p>把默认双臂隐藏后，用同样圆润的袖子和小手围住杯子或接住递来的东西。脸和身形共用母版。</p>
+<div class="scene"><svg viewBox="0 0 500 300" role="img" aria-label="朱迪坐着捧杯，尼克向她递冰棍，尾巴盖在膝上">
+<rect x="70" y="157" width="355" height="101" rx="25" fill="#3d5a5e"/><rect x="84" y="142" width="327" height="67" rx="22" fill="#47696e"/>
+<g data-character="judy" data-expression="sad" data-pose="sit" data-ears="droop" data-hands="hidden" transform="translate(81 53) scale(.92)">
+<path d="M51 146 Q46 163 65 168 M99 146 Q106 163 86 168" stroke="#B8C6E4" stroke-width="12" fill="none" stroke-linecap="round"/>
+<rect x="63" y="155" width="27" height="24" rx="5" fill="#8A5A3A"/><circle cx="64" cy="169" r="6" fill="#A6ABBB"/><circle cx="89" cy="169" r="6" fill="#A6ABBB"/>
+</g>
+<g data-character="nick" data-pose="sit" data-look="left" data-hands="hidden" data-tail="hidden" transform="translate(265 53) scale(.92)">
+<path d="M52 146 Q34 135 14 126 M111 148 Q122 164 115 177" stroke="#B3C28E" stroke-width="14" fill="none" stroke-linecap="round"/>
+<circle cx="13" cy="125" r="6" fill="#DB6E38"/><circle cx="115" cy="178" r="6" fill="#DB6E38"/>
+<path d="M12 122 L7 111" stroke="#CAA16B" stroke-width="4" stroke-linecap="round"/><rect x="-4" y="91" width="18" height="25" rx="8" fill="#D98A9F"/>
+</g>
+<path d="M371 228 Q331 267 155 246 Q143 240 155 232 Q280 246 350 214Z" fill="#DB6E38"/><path d="M155 232 Q175 234 190 235 L184 249 Q164 249 155 246 Q143 240 155 232Z" fill="#F2E3C8"/>
+</svg></div>
+<h2>接入一幕</h2>
+<pre>&lt;g data-character="judy" data-expression="smile"
+   transform="translate(110 155.6) scale(.4)"&gt;&lt;/g&gt;
+
+&lt;!-- 页面底部只加载一次；动态插图后调用 ZCharacters.render(container)。 --&gt;
+&lt;script src="../assets/characters.js"&gt;&lt;/script&gt;</pre>
+<p class="note">完整选项、姿态坐标、道具叠放与母版维护方法见 <a href="角色绘制规范.md">角色绘制规范</a>。母版：<a href="../assets/characters/judy.svg">朱迪 SVG</a> · <a href="../assets/characters/nick.svg">尼克 SVG</a>。</p>
+<footer>仅作为后续插画与故事制作的参考页。</footer>
+</main>
+<script src="../assets/characters.js"></script>
+<script>
+(function(){
+var moods=[['smile','微笑'],['sad','低落'],['worried','担心'],['surprised','惊讶'],['sleepy','睡着'],['laugh','笑起来'],['neutral','安静'],['stern','扮凶']];
+var names=['judy','nick'];
+function card(who,label,attrs){return '<figure class="card"><svg viewBox="0 0 200 240" aria-label="'+label+'"><g data-character="'+who+'" transform="translate('+(who==='judy'?25:0)+' 10)" '+attrs+'></g></svg><figcaption>'+label+'</figcaption></figure>'}
+document.getElementById('expressions').innerHTML=moods.map(function(m,i){var who=names[i%2];return card(who,m[1],'data-expression="'+m[0]+'"'+(m[0]==='sad'?' data-ears="droop"':''))}).join('');
+document.getElementById('poses').innerHTML=card('judy','坐着垂耳','data-pose="sit" data-ears="droop" data-expression="sad"')+card('nick','迈步','data-pose="walk"')+card('judy','背影 · 耳朵随风','data-view="back" data-ears="wind"')+card('nick','夜里的剪影','data-view="silhouette" data-silhouette="#8d92ab"');
+ZCharacters.render(document);
+})();
+</script></body></html>

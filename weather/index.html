@@ -248,28 +248,15 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <path d="M156 138 a9 9 0 0 1 17 -4 a7 7 0 0 1 8 11 l-22 0 Z" fill="#8fa0c8" stroke="none"/>
       </g>
       <rect class="cursor" x="222" y="152" width="8" height="12" fill="#8fa0c8"/>
-      <!-- 朱迪坐在沙发上刷手机 -->
-      <g>
-        <rect x="292" y="128" width="76" height="96" rx="12" fill="#3d5a5e" opacity=".9"/>
-        <rect x="298" y="116" width="64" height="28" rx="10" fill="#47696e"/>
-        <circle cx="344" cy="140" r="5" fill="#ffd98a" opacity=".5"/>
-        <ellipse cx="330" cy="176" rx="20" ry="24" fill="#2B3556"/>
-        <circle cx="330" cy="148" r="14" fill="#A6ABBB"/>
-        <g fill="#A6ABBB">
-          <ellipse cx="323" cy="132" rx="4.4" ry="13" transform="rotate(-8 323 132)"/>
-          <ellipse cx="337" cy="131" rx="4.4" ry="13" transform="rotate(8 337 131)"/>
-        </g>
-        <g fill="#E9BCCF">
-          <ellipse cx="323" cy="134" rx="2.2" ry="9" transform="rotate(-8 323 134)"/>
-          <ellipse cx="337" cy="133" rx="2.2" ry="9" transform="rotate(8 337 133)"/>
-        </g>
-        <ellipse cx="330" cy="152" rx="8" ry="5.5" fill="#CDD1DC"/>
-        <circle cx="326.5" cy="146" r="3.6" fill="#6F52BE"/>
-        <circle cx="333.5" cy="146" r="3.6" fill="#6F52BE"/>
-        <circle cx="326.5" cy="147" r="1.6" fill="#2A2140"/>
-        <circle cx="333.5" cy="147" r="1.6" fill="#2A2140"/>
-        <rect x="337" y="160" width="8" height="13" rx="2" fill="#10141f" stroke="#2c3252" stroke-width="1.5"/>
-      </g>
+      <!-- 朱迪坐在沙发上刷手机：统一角色，保留手持手机的动作 -->
+      <rect x="292" y="128" width="76" height="96" rx="12" fill="#3d5a5e" opacity=".9"/>
+      <rect x="298" y="116" width="64" height="28" rx="10" fill="#47696e"/>
+      <circle cx="344" cy="140" r="5" fill="#ffd98a" opacity=".5"/>
+      <g data-character="judy" transform="translate(292.5 94) scale(.5)" data-pose="sit" data-expression="worried" data-look="down" data-hands="hidden"></g>
+      <path d="M318 167 Q316 180 327 181 M342 167 Q344 177 339 180" stroke="#B8C6E4" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M325 177 Q320 177 322 182 Q326 186 330 181Z M339 175 Q335 174 334 179 Q335 184 340 182 Q343 179 339 175Z" fill="#A6ABBB"/>
+      <rect x="332" y="162" width="10" height="17" rx="2" fill="#10141f" stroke="#2c3252" stroke-width="1.5"/>
+      <rect x="334" y="165" width="6" height="10" rx="1" fill="#8fa0c8" opacity=".6"/>
       <rect x="0" y="252" width="380" height="48" fill="#141829"/>
     </svg>
   </div>
@@ -391,27 +378,9 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <line x1="146" y1="392" x2="146" y2="460"/>
         <line x1="22" y1="392" x2="150" y2="404"/>
       </g>
-      <!-- 朱迪背影（长耳朵） -->
-      <g>
-        <circle cx="200" cy="428" r="4" fill="#EDEFF4"/>
-        <ellipse cx="214" cy="428" rx="15" ry="18" fill="#2B3556"/>
-        <circle cx="214" cy="404" r="11" fill="#A6ABBB"/>
-        <ellipse cx="208" cy="388" rx="4.6" ry="13" transform="rotate(-8 208 388)" fill="#A6ABBB"/>
-        <ellipse cx="220" cy="387" rx="4.6" ry="13" transform="rotate(8 220 387)" fill="#A6ABBB"/>
-        <ellipse cx="208" cy="390" rx="2.2" ry="9" transform="rotate(-8 208 390)" fill="#E9BCCF"/>
-        <ellipse cx="220" cy="389" rx="2.2" ry="9" transform="rotate(8 220 389)" fill="#E9BCCF"/>
-      </g>
-      <!-- 尼克背影（尖耳朵 + 大尾巴） -->
-      <g>
-        <ellipse cx="246" cy="430" rx="17" ry="19" fill="#B3C28E"/>
-        <circle cx="246" cy="404" r="12" fill="#DB6E38"/>
-        <path d="M240 396 L236 382 L248 393 Z" fill="#DB6E38"/>
-        <path d="M252 394 L260 381 L247 392 Z" fill="#DB6E38"/>
-        <path d="M239 401 L233 389 L245 398 Z" fill="#4A2C1C"/>
-        <path d="M254 400 L262 388 L250 398 Z" fill="#4A2C1C"/>
-        <path d="M262 434 Q276 430 280 418 Q285 430 276 438 Z" fill="#DB6E38"/>
-        <ellipse cx="279" cy="420" rx="4.5" ry="4" fill="#F2E3C8"/>
-      </g>
+      <!-- 朱迪与尼克在升梯上看城市，保留背向视角 -->
+      <g data-character="judy" transform="translate(187 369) scale(.36)" data-view="back"></g>
+      <g data-character="nick" transform="translate(212.4 361) scale(.4)" data-view="back"></g>
     </svg>
   </div>
 </section>
@@ -550,45 +519,25 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <circle cx="102" cy="219" r="5" fill="none" stroke="#3a3450" stroke-width="1.8"/>
       </g>
       <!-- 朱迪（中，捧着大杯） -->
-      <g>
-        <circle cx="152" cy="212" r="6.5" fill="#EDEFF4"/>
-        <ellipse cx="170" cy="222" rx="18" ry="22" fill="#2B3556"/>
-        <rect x="160" y="233" width="20" height="4.5" rx="2.2" fill="#1D2540"/>
-        <path d="M156 206 Q150 216 154 226" stroke="#B8C6E4" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <circle cx="156" cy="228" r="4.2" fill="#A6ABBB"/>
-        <rect x="150" y="230" width="15" height="13" rx="3" fill="#c98d5f"/>
-        <circle cx="170" cy="206" r="10.5" fill="#A6ABBB"/>
-        <ellipse cx="165" cy="192" rx="4" ry="11.5" transform="rotate(-8 165 192)" fill="#A6ABBB"/>
-        <ellipse cx="175" cy="191" rx="4" ry="11.5" transform="rotate(8 175 191)" fill="#A6ABBB"/>
-        <ellipse cx="165" cy="194" rx="1.9" ry="8" transform="rotate(-8 165 194)" fill="#E9BCCF"/>
-        <ellipse cx="175" cy="193" rx="1.9" ry="8" transform="rotate(8 175 193)" fill="#E9BCCF"/>
-        <ellipse cx="170" cy="209" rx="7" ry="4.5" fill="#CDD1DC"/>
-        <circle cx="167" cy="204" r="3.2" fill="#6F52BE"/>
-        <circle cx="173" cy="204" r="3.2" fill="#6F52BE"/>
-        <path d="M167.5 214.5 Q170 216.5 172.5 214.5" stroke="#5A6070" stroke-width="1.3" fill="none" stroke-linecap="round"/>
-      </g>
-      <!-- 尼克（右，晃口袋） -->
-      <g>
-        <ellipse cx="228" cy="228" rx="19" ry="21" fill="#B3C28E"/>
-        <path d="M222 210 L228 220 L234 210 Z" fill="#F2E3C8"/>
-        <path d="M226 216 L230 216 L231 232 L228 235 L225 232 Z" fill="#2E3A5C"/>
-        <ellipse cx="228" cy="242" rx="15" ry="12" fill="#3E4A6B"/>
-        <path d="M220 208 Q212 216 212 226" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <circle cx="212" cy="228" r="4.2" fill="#DB6E38"/>
-        <circle cx="228" cy="200" r="10.5" fill="#DB6E38"/>
-        <path d="M222 194 L218 180 L230 192 Z" fill="#DB6E38"/>
-        <path d="M235 193 L243 179 L231 191 Z" fill="#DB6E38"/>
-        <path d="M221 197 L215 185 L227 195 Z" fill="#4A2C1C"/>
-        <path d="M236 196 L244 184 L232 195 Z" fill="#4A2C1C"/>
-        <ellipse cx="228" cy="204" rx="7.5" ry="4.8" fill="#F2E3C8"/>
-        <path d="M222.5 202 a4 4 0 0 0 7 0 Z" fill="#6E9E55"/>
-        <path d="M229 202 a4 4 0 0 0 7 0 Z" fill="#6E9E55"/>
-        <path d="M223 208 Q228 211 233 208" stroke="#4E3430" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-      </g>
+      <g data-character="judy" transform="translate(138.5 161) scale(.42)" data-pose="sit" data-expression="smile" data-look="left" data-hands="hidden"></g>
+      <path d="M160 222 Q153 224 155 228 M181 221 Q175 226 167 227" stroke="#B8C6E4" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+      <rect x="152" y="217" width="18" height="16" rx="3" fill="#c98d5f"/>
+      <path d="M170 221 Q177 220 176 225 Q176 230 170 229" stroke="#c98d5f" stroke-width="2.5" fill="none"/>
+      <path d="M154 218 H168" stroke="#6E4630" stroke-width="2" stroke-linecap="round"/>
+      <path d="M152 223 Q147 223 150 228 Q153 231 156 226Z M168 223 Q164 222 164 226 Q166 230 170 227Z" fill="#A6ABBB"/>
+      <!-- 尼克（右，晃口袋）；尾巴在前景单独覆盖膝盖 -->
+      <g data-character="nick" transform="translate(187.7 150) scale(.48)" data-pose="sit" data-expression="smile" data-look="left" data-hands="hidden" data-tail="hidden"></g>
+      <!-- 两侧短袖向外展开；橙色前臂和手掌与盖膝尾巴留出空隙 -->
+      <path d="M212 220 Q203 218 201 222 M241 220 Q250 218 252 222" stroke="#B3C28E" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+      <path d="M201 225 Q204 228 211 224 M252 225 Q255 231 250 234" stroke="#DB6E38" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <path d="M198 223 Q201 225 204 222 M249 223 Q252 225 255 222" stroke="#98A873" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="211" cy="224" rx="3.5" ry="3" fill="#DB6E38"/>
+      <ellipse cx="250" cy="234" rx="3.5" ry="3" fill="#DB6E38"/>
+      <path d="M214 222 L218 222 L218 229" stroke="#98A873" stroke-width="1.2" fill="none"/>
       <!-- 大尾巴盖住朱迪的膝盖 -->
       <g id="tail">
-        <path d="M212 238 Q190 252 164 248 Q148 244 146 234 Q156 224 178 230 Q198 236 214 232 Z" fill="#DB6E38"/>
-        <ellipse cx="152" cy="236" rx="8" ry="7" fill="#F2E3C8"/>
+        <path d="M238 235 C217 238 197 247 176 246 C159 246 147 242 146 234 C152 226 168 228 181 232 C202 238 223 230 239 229Z" fill="#DB6E38"/>
+        <path d="M146 234 Q153 227 165 229 L161 233 L166 237 L160 239 L163 244 Q149 242 146 234Z" fill="#F2E3C8"/>
       </g>
     </svg>
   </div>
@@ -703,32 +652,13 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <!-- 街 -->
       <rect x="0" y="180" width="380" height="120" fill="#232842"/>
       <rect x="0" y="180" width="380" height="8" fill="#2c3252"/>
-      <!-- 朱迪：拿着没打开的伞走路 -->
-      <g>
-        <ellipse cx="150" cy="262" rx="28" ry="5" fill="#141829" opacity=".7"/>
-        <!-- 合着的伞 -->
-        <line x1="184" y1="196" x2="176" y2="252" stroke="#c05a52" stroke-width="6" stroke-linecap="round"/>
-        <path d="M186 194 q4 -3 2 -6" stroke="#8d8577" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <ellipse cx="150" cy="232" rx="19" ry="24" fill="#2B3556"/>
-        <rect x="139" y="244" width="22" height="4.5" rx="2.2" fill="#1D2540"/>
-        <path d="M136 214 Q130 224 134 236" stroke="#B8C6E4" stroke-width="7.5" fill="none" stroke-linecap="round"/>
-        <path d="M164 214 Q172 224 174 232" stroke="#B8C6E4" stroke-width="7.5" fill="none" stroke-linecap="round"/>
-        <circle cx="135" cy="238" r="4.4" fill="#A6ABBB"/>
-        <circle cx="173" cy="232" r="4.4" fill="#A6ABBB"/>
-        <ellipse cx="144" cy="258" rx="6.5" ry="3.6" fill="#222B47"/>
-        <ellipse cx="155" cy="258" rx="6.5" ry="3.6" fill="#222B47"/>
-        <circle cx="150" cy="192" r="14" fill="#A6ABBB"/>
-        <ellipse cx="143" cy="176" rx="4.6" ry="13" transform="rotate(-8 143 176)" fill="#A6ABBB"/>
-        <ellipse cx="157" cy="175" rx="4.6" ry="13" transform="rotate(8 157 175)" fill="#A6ABBB"/>
-        <ellipse cx="143" cy="178" rx="2.3" ry="9" transform="rotate(-8 143 178)" fill="#E9BCCF"/>
-        <ellipse cx="157" cy="177" rx="2.3" ry="9" transform="rotate(8 157 177)" fill="#E9BCCF"/>
-        <ellipse cx="150" cy="196" rx="8" ry="5.5" fill="#CDD1DC"/>
-        <circle cx="146.5" cy="190" r="3.6" fill="#6F52BE"/>
-        <circle cx="153.5" cy="190" r="3.6" fill="#6F52BE"/>
-        <path d="M147 201 Q150 203.5 153 201" stroke="#5A6070" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-        <!-- 嘴角有一点点上扬 -->
-        <path d="M146.8 200.4 Q150 202.2 153.2 200.4" stroke="#5A6070" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".01"/>
-      </g>
+      <!-- 朱迪：拿着没打开的伞走路，步态和手持物独立保留 -->
+      <ellipse cx="150" cy="262" rx="28" ry="5" fill="#141829" opacity=".7"/>
+      <g data-character="judy" transform="translate(105 132) scale(.6)" data-pose="walk" data-expression="smile" data-look="right" data-hands="hidden"></g>
+      <line x1="184" y1="196" x2="176" y2="252" stroke="#c05a52" stroke-width="6" stroke-linecap="round"/>
+      <path d="M186 194 q4 -3 2 -6" stroke="#8d8577" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M136 219 Q127 229 132 239 M164 218 Q172 225 174 232" stroke="#B8C6E4" stroke-width="7.5" fill="none" stroke-linecap="round"/>
+      <path d="M130 235 Q126 236 129 241 Q132 245 136 242 Q139 237 135 235Z M172 228 Q177 227 179 232 Q178 238 173 236 Q169 234 172 228Z" fill="#A6ABBB"/>
       <!-- 街角路灯（已经不用开） -->
       <rect x="292" y="150" width="4" height="112" fill="#2c3252"/>
       <circle cx="294" cy="148" r="6" fill="#3a4260"/>
@@ -805,6 +735,7 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
 </footer>
 </main>
 
+<script src="../assets/characters.js"></script>
 <script src="../assets/story.js"></script>
 <script>
 /* 本页专属：揭预报板 —— 点一下，揭掉一张坏天气 */

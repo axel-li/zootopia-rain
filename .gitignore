@@ -1,1 +1,4 @@
 .shots/
+.DS_Store
+# Local art experiments and visual QA; approved masters live in assets/characters/.
+output/

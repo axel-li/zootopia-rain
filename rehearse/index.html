@@ -229,50 +229,20 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
           <line x1="178" y1="184" x2="222" y2="184"/>
         </g>
       </g>
-      <!-- 写字的朱迪 -->
-      <g>
-        <ellipse cx="130" cy="180" rx="24" ry="23" fill="#2B3556"/>
-        <path d="M112 164 Q104 176 108 188" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="109" cy="190" r="4.6" fill="#A6ABBB"/>
-        <path d="M148 164 Q158 172 162 182" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="163" cy="184" r="4.6" fill="#A6ABBB"/>
-        <line x1="163" y1="184" x2="188" y2="176" stroke="#c9a24b" stroke-width="3.5" stroke-linecap="round"/>
-        <!-- 竖起的耳朵（微微内倾） -->
-        <g transform="rotate(-5 121 118)">
-          <ellipse cx="121" cy="118" rx="6.5" ry="22" fill="#A6ABBB"/>
-          <ellipse cx="121" cy="121" rx="3.4" ry="15" fill="#E9BCCF"/>
-        </g>
-        <g transform="rotate(5 139 118)">
-          <ellipse cx="139" cy="118" rx="6.5" ry="22" fill="#A6ABBB"/>
-          <ellipse cx="139" cy="121" rx="3.4" ry="15" fill="#E9BCCF"/>
-        </g>
-        <!-- 头 -->
-        <circle cx="130" cy="146" r="17" fill="#A6ABBB"/>
-        <ellipse cx="130" cy="152" rx="11" ry="8" fill="#CDD1DC"/>
-        <!-- 专注向下看的眼睛 -->
-        <ellipse cx="123.5" cy="145" rx="4.4" ry="4.8" fill="#6F52BE"/>
-        <ellipse cx="136.5" cy="145" rx="4.4" ry="4.8" fill="#6F52BE"/>
-        <circle cx="123.5" cy="146.6" r="1.9" fill="#2A2140"/>
-        <circle cx="136.5" cy="146.6" r="1.9" fill="#2A2140"/>
-        <path d="M119 138.5 Q123.5 137 128 138.5 M132 138.5 Q136.5 137 141 138.5" stroke="#6A7080" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-        <path d="M128 157.5 Q130 156.5 132 157.5 Q131.4 160 130 160.2 Q128.6 160 128 157.5 Z" fill="#C4708A"/>
+      <!-- 写字的朱迪：向下看剧本，手臂与铅笔保留为动作层 -->
+      <defs><clipPath id="rehearse-writer-behind-desk"><rect width="380" height="188"/></clipPath></defs>
+      <g clip-path="url(#rehearse-writer-behind-desk)">
+        <g data-character="judy" transform="translate(91 90) scale(.52)" data-pose="sit" data-expression="worried" data-look="down" data-hands="hidden"></g>
       </g>
-      <!-- 沙发后探头的尼克（爪子搭在椅背上） -->
-      <g>
-        <rect x="286" y="128" width="94" height="82" rx="14" fill="#3d5a5e"/>
-        <rect x="292" y="114" width="82" height="26" rx="12" fill="#47696e"/>
-        <ellipse cx="312" cy="118" rx="6" ry="4" fill="#DB6E38"/>
-        <ellipse cx="342" cy="118" rx="6" ry="4" fill="#DB6E38"/>
-        <circle cx="327" cy="94" r="16" fill="#DB6E38"/>
-        <path d="M315 84 L309 66 L327 80 Z" fill="#DB6E38"/>
-        <path d="M339 82 L347 64 L331 78 Z" fill="#DB6E38"/>
-        <path d="M314 86 L307 71 L324 82 Z" fill="#4A2C1C"/>
-        <path d="M340 85 L348 70 L333 81 Z" fill="#4A2C1C"/>
-        <ellipse cx="327" cy="100" rx="8.5" ry="5.5" fill="#F2E3C8"/>
-        <path d="M317 94 A4.5 4.5 0 0 0 326 94 Z" fill="#6E9E55"/>
-        <path d="M328 94 A4.5 4.5 0 0 0 337 94 Z" fill="#6E9E55"/>
-        <path d="M323 102 Q327 104.5 331 102" stroke="#4E3430" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-      </g>
+      <path d="M112 164 Q104 176 108 188 M148 164 Q158 172 162 182" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M106 186 Q102 190 107 194 Q112 196 114 190 Q112 185 106 186Z M160 180 Q155 182 159 187 Q164 191 168 186 Q168 181 160 180Z" fill="#A6ABBB"/>
+      <line x1="163" y1="184" x2="188" y2="176" stroke="#c9a24b" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- 沙发后探头的尼克（仅头部，爪子搭在椅背上） -->
+      <rect x="286" y="128" width="94" height="82" rx="14" fill="#3d5a5e"/>
+      <rect x="292" y="114" width="82" height="26" rx="12" fill="#47696e"/>
+      <path d="M320 108 Q327 112 334 108 L335 116 L319 116Z" fill="#DB6E38"/>
+      <g data-character="nick" transform="translate(285 42) scale(.5)" data-part="head" data-expression="smile" data-look="left"></g>
+      <path d="M307 115 Q312 111 317 115 Q320 120 313 122 Q306 122 307 115Z M337 115 Q343 111 347 116 Q349 121 341 122 Q336 121 337 115Z" fill="#DB6E38"/>
     </svg>
   </div>
 </section>
@@ -309,11 +279,9 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
           <line x1="204" y1="158" x2="256" y2="158"/>
         </g>
       </g>
-      <!-- 拿着剧本的狐狸爪 -->
-      <g>
-        <path d="M282 158 Q300 150 316 156" stroke="#B3C28E" stroke-width="9" fill="none" stroke-linecap="round"/>
-        <circle cx="320" cy="158" r="5.5" fill="#DB6E38"/>
-      </g>
+      <!-- 拿着剧本的狐狸爪：与统一角色相同的圆润轮廓 -->
+      <path d="M310 169 Q301 158 284 163" stroke="#B3C28E" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M282 157 Q276 153 272 157 L265 161 Q261 163 265 167 L272 167 Q267 173 272 175 Q279 175 284 168 Q289 164 282 157Z" fill="#DB6E38"/>
     </svg>
   </div>
 </section>
@@ -343,8 +311,8 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <path d="M332 46 Q324 130 330 218"/>
       </g>
       <!-- 尾巴当帘绳（系在右帘上） -->
-      <path d="M310 120 Q296 128 284 124" stroke="#DB6E38" stroke-width="9" fill="none" stroke-linecap="round"/>
-      <ellipse cx="281" cy="123" rx="5.5" ry="4.5" fill="#F2E3C8"/>
+      <path d="M272 222 C300 216 310 181 305 151 L302 133 Q292 132 282 129 L281 119 Q299 122 310 116 C324 140 323 180 308 207 Q296 226 276 232Z" fill="#DB6E38"/>
+      <path d="M281 119 Q286 120 290 120 L288 124 L291 129 Q286 130 282 129 Q276 126 281 119Z" fill="#F2E3C8"/>
       <!-- 暖光与舞台地毯 -->
       <ellipse cx="190" cy="230" rx="150" ry="70" fill="#ffd98a" opacity=".06"/>
       <ellipse cx="190" cy="252" rx="140" ry="34" fill="#3d5a5e"/>
@@ -360,58 +328,26 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <rect x="304" y="224" width="18" height="15" rx="3" fill="#c98d5f"/>
       <rect x="328" y="228" width="13" height="11" rx="3" fill="#c98d5f"/>
       <path class="steam" d="M311 220 q3 -5 0 -8" stroke="#ece5d3" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-      <!-- 笑倒的朱迪（左） -->
-      <g>
-        <ellipse cx="128" cy="212" rx="21" ry="19" fill="#2B3556" transform="rotate(-10 128 212)"/>
-        <!-- 放松后摆的耳朵 -->
-        <ellipse cx="112" cy="166" rx="7" ry="19" transform="rotate(28 112 166)" fill="#A6ABBB"/>
-        <ellipse cx="109" cy="169" rx="3.6" ry="13" transform="rotate(28 109 169)" fill="#E9BCCF"/>
-        <ellipse cx="142" cy="162" rx="7" ry="19" transform="rotate(38 142 162)" fill="#A6ABBB"/>
-        <ellipse cx="139" cy="166" rx="3.6" ry="13" transform="rotate(38 139 166)" fill="#E9BCCF"/>
-        <!-- 后仰大笑的头 -->
-        <g transform="rotate(-12 128 186)">
-          <circle cx="128" cy="184" r="17.5" fill="#A6ABBB"/>
-          <ellipse cx="128" cy="190" rx="11" ry="8" fill="#CDD1DC"/>
-          <path d="M118 181 Q122.5 185 127 181" stroke="#4A5060" stroke-width="1.9" fill="none" stroke-linecap="round"/>
-          <path d="M131 181 Q135.5 185 140 181" stroke="#4A5060" stroke-width="1.9" fill="none" stroke-linecap="round"/>
-          <path d="M119 194 Q128 203 137 194 Q133 201.5 128 202 Q123 201.5 119 194 Z" fill="#4E3430"/>
-          <path d="M123 199 Q128 201.5 133 199 Q130 202.4 128 202.5 Q126 202.4 123 199 Z" fill="#C4708A"/>
-          <path d="M142 186 Q136 190 132 194" stroke="#B8C6E4" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <circle cx="131" cy="195" r="4.4" fill="#A6ABBB"/>
-        </g>
-        <ellipse cx="120" cy="240" rx="7" ry="4" fill="#222B47"/>
-        <ellipse cx="146" cy="244" rx="7" ry="4" fill="#222B47"/>
+      <!-- 笑倒的朱迪（左）：后仰、耳朵后摆，一只手掩住笑容 -->
+      <g transform="rotate(-12 128 208)">
+        <g data-character="judy" transform="translate(86 124) scale(.56)" data-expression="laugh" data-ears="wind" data-hands="hidden"></g>
+        <path d="M142 204 Q143 195 135 193 M113 205 Q108 215 122 219" stroke="#B8C6E4" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M132 189 Q127 189 127 194 Q129 199 134 197 Q139 194 135 190Z M119 215 Q114 219 120 223 Q125 226 128 220 Q127 216 119 215Z" fill="#A6ABBB"/>
       </g>
-      <!-- 演凶领导的尼克（右） -->
-      <g>
-        <ellipse cx="252" cy="216" rx="23" ry="20" fill="#B3C28E"/>
-        <path d="M246 198 L252 208 L258 198 Z" fill="#F2E3C8"/>
-        <path d="M250 204 L254 204 L255.5 220 L252 223 L248.5 220 Z" fill="#2E3A5C"/>
-        <path d="M236 206 Q226 214 228 226" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="229" cy="228" r="4.6" fill="#DB6E38"/>
-        <path d="M270 204 Q282 196 288 182" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="290" cy="178" r="4.6" fill="#DB6E38"/>
-        <line x1="291" y1="174" x2="298" y2="150" stroke="#c9cfdd" stroke-width="4" stroke-linecap="round"/>
-        <ellipse cx="299.5" cy="143" rx="7" ry="10" fill="#c9cfdd"/>
-        <ellipse cx="244" cy="238" rx="7" ry="4" fill="#222B47"/>
-        <ellipse cx="262" cy="240" rx="7" ry="4" fill="#222B47"/>
-        <circle cx="254" cy="172" r="19" fill="#DB6E38"/>
-        <path d="M242 160 L236 142 L252 156 Z" fill="#DB6E38"/>
-        <path d="M266 158 L276 141 L258 155 Z" fill="#DB6E38"/>
-        <path d="M241 162 L234 146 L250 157 Z" fill="#4A2C1C"/>
-        <path d="M267 160 L277 144 L259 156 Z" fill="#4A2C1C"/>
-        <ellipse cx="254" cy="182" rx="10" ry="6.5" fill="#F2E3C8"/>
-        <g fill="none" stroke="#3a3450" stroke-width="2.4">
-          <circle cx="246" cy="170" r="6.5"/>
-          <circle cx="262" cy="170" r="6.5"/>
-          <line x1="252.5" y1="170" x2="255.5" y2="170"/>
-        </g>
-        <circle cx="246" cy="170" r="2.6" fill="#2E2016"/>
-        <circle cx="262" cy="170" r="2.6" fill="#2E2016"/>
-        <path d="M240 160 L251 164 M268 160 L257 164" stroke="#8A4A26" stroke-width="2.8" stroke-linecap="round"/>
-        <ellipse cx="254" cy="190" rx="5.5" ry="4.5" fill="#4E3430"/>
-        <path d="M236 178 Q228 180 230 187 Q237 189 241 184 Z" fill="#F2E3C8"/>
-        <path d="M272 178 Q280 180 278 187 Q271 189 267 184 Z" fill="#F2E3C8"/>
+      <!-- 演凶领导的尼克（右）：夸张皱眉、老花镜、汤勺权杖 -->
+      <g data-character="nick" transform="translate(205 120) scale(.56)" data-expression="stern" data-hands="hidden" data-tail="hidden"></g>
+      <!-- 放低与举勺的双臂都露出前臂，短袖不再与身体并成一块 -->
+      <path d="M234 201 Q225 203 222 211 M267 201 Q279 197 281 190" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M222 214 Q220 222 225 227 M283 187 Q287 181 290 178" stroke="#DB6E38" stroke-width="5.2" fill="none" stroke-linecap="round"/>
+      <path d="M218 211 Q222 214 226 211 M278 189 Q282 192 285 188" stroke="#98A873" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="225" cy="227" rx="4" ry="3.7" fill="#DB6E38"/>
+      <ellipse cx="290" cy="178" rx="4.4" ry="3.8" fill="#DB6E38"/>
+      <line x1="291" y1="174" x2="298" y2="150" stroke="#c9cfdd" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="299.5" cy="143" rx="7" ry="10" fill="#c9cfdd"/>
+      <g fill="none" stroke="#3a3450" stroke-width="2.1">
+        <circle cx="241.5" cy="175" r="6.8"/>
+        <circle cx="259.5" cy="174.5" r="6.8"/>
+        <path d="M248.3 174.8 L252.7 174.6 M234.7 173 L231 170 M266.3 173 L270 169"/>
       </g>
     </svg>
   </div>
@@ -441,54 +377,27 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <circle cx="140" cy="122" r="8" fill="#c9a24b"/>
         <path d="M140 112 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 Z" fill="#ffe6ae"/>
       </g>
-      <!-- 坐着的朱迪 -->
-      <g>
-        <ellipse cx="106" cy="196" rx="22" ry="24" fill="#2B3556"/>
-        <path d="M90 178 Q84 190 88 200" stroke="#B8C6E4" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <!-- 微垂安静的耳朵 -->
-        <path d="M96 146 Q82 154 80 174" stroke="#A6ABBB" stroke-width="11" fill="none" stroke-linecap="round"/>
-        <path d="M96 150 Q86 157 84 170" stroke="#E9BCCF" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-        <path d="M116 146 Q128 156 126 176" stroke="#A6ABBB" stroke-width="11" fill="none" stroke-linecap="round"/>
-        <path d="M115 150 Q125 158 124 172" stroke="#E9BCCF" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-        <circle cx="106" cy="158" r="16.5" fill="#A6ABBB"/>
-        <ellipse cx="106" cy="164" rx="10.5" ry="7.5" fill="#CDD1DC"/>
-        <ellipse cx="100" cy="157" rx="4.4" ry="4.8" fill="#6F52BE"/>
-        <ellipse cx="112" cy="157" rx="4.4" ry="4.8" fill="#6F52BE"/>
-        <circle cx="100" cy="158.8" r="1.8" fill="#2A2140"/>
-        <circle cx="112" cy="158.8" r="1.8" fill="#2A2140"/>
-        <path d="M98 149.5 Q102 151.5 106 150 M110 150 Q114 151.5 118 149.5" stroke="#6A7080" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-        <path d="M101 169 Q106 171.5 111 169" stroke="#5A6070" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-      </g>
-      <!-- 出戏的尼克（老花镜挂在领口） -->
-      <g>
-        <ellipse cx="212" cy="196" rx="22" ry="22" fill="#B3C28E"/>
-        <path d="M206 178 L212 188 L218 178 Z" fill="#F2E3C8"/>
-        <path d="M210 184 L214 184 L215 200 L212 203 L209 200 Z" fill="#2E3A5C"/>
-        <!-- 搭在朱迪腿上的手 -->
-        <path d="M192 184 Q178 192 172 202" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="170" cy="204" r="4.6" fill="#DB6E38"/>
-        <circle cx="214" cy="170" r="17" fill="#DB6E38"/>
-        <path d="M204 158 L198 140 L214 154 Z" fill="#DB6E38"/>
-        <path d="M224 156 L234 137 L216 152 Z" fill="#DB6E38"/>
-        <path d="M203 160 L196 143 L212 155 Z" fill="#4A2C1C"/>
-        <path d="M226 158 L235 140 L219 155 Z" fill="#4A2C1C"/>
-        <!-- 温柔的眯眯眼 -->
-        <path d="M204 167 A5 5 0 0 0 214 167 Z" fill="#6E9E55"/>
-        <path d="M216 167 A5 5 0 0 0 226 167 Z" fill="#6E9E55"/>
-        <circle cx="209" cy="168.5" r="1.7" fill="#2E2016"/>
-        <circle cx="221" cy="168.5" r="1.7" fill="#2E2016"/>
-        <path d="M204 176 Q214 179 224 176" stroke="#4E3430" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-        <!-- 挂在领口的老花镜 -->
-        <g fill="none" stroke="#3a3450" stroke-width="1.8">
-          <circle cx="207" cy="188" r="4"/>
-          <circle cx="215" cy="188" r="4"/>
-          <line x1="211" y1="188" x2="212" y2="188"/>
-        </g>
+      <!-- 坐着的朱迪：安静垂耳，双手收在膝前 -->
+      <g data-character="judy" transform="translate(65.5 100) scale(.54)" data-pose="sit" data-expression="sad" data-ears="droop" data-look="right" data-hands="hidden"></g>
+      <path d="M94 178 Q86 189 94 201 M119 178 Q125 191 113 203" stroke="#B8C6E4" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M91 198 Q87 203 93 206 Q99 209 102 204 Q99 199 94 198Z M109 200 Q105 203 109 207 Q116 208 119 203 Q116 199 109 200Z" fill="#A6ABBB"/>
+      <!-- 出戏的尼克（老花镜挂在领口，手伸向朱迪） -->
+      <g data-character="nick" transform="translate(170 120) scale(.5)" data-pose="sit" data-expression="smile" data-look="left" data-hands="hidden" data-tail="hidden"></g>
+      <!-- 伸向朱迪的手抬到尾巴上方，另一只手向外垂下，双掌均不接尾巴 -->
+      <path d="M195 192 Q186 190 181 194 M228 192 Q240 190 244 198" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M181 197 Q176 198 171 198 M244 201 Q248 207 244 211" stroke="#DB6E38" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <path d="M178 194 Q181 197 184 194 M241 198 Q244 201 247 198" stroke="#98A873" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="171" cy="198" rx="3.7" ry="3.2" fill="#DB6E38"/>
+      <ellipse cx="244" cy="211" rx="3.7" ry="3.2" fill="#DB6E38"/>
+      <g fill="none" stroke="#3a3450" stroke-width="1.8">
+        <circle cx="209" cy="193" r="4"/>
+        <circle cx="218" cy="193" r="4"/>
+        <path d="M213 193 L214 193 M207 189 L209 186"/>
       </g>
       <!-- 大尾巴盖住她的膝盖 -->
       <g>
-        <path d="M232 200 Q214 226 182 226 Q156 226 144 212 Q140 203 148 198 Q158 193 172 199 Q200 210 232 194 Z" fill="#DB6E38"/>
-        <ellipse cx="150" cy="203" rx="9" ry="8" fill="#F2E3C8"/>
+        <path d="M234 209 C214 224 176 227 150 221 C129 218 111 215 104 206 C100 198 108 193 119 196 C151 209 193 215 235 201Z" fill="#DB6E38"/>
+        <path d="M104 206 Q99 198 109 195 Q119 195 128 200 L122 204 L128 210 L120 210 L125 216 Q110 213 104 206Z" fill="#F2E3C8"/>
       </g>
     </svg>
   </div>
@@ -534,26 +443,12 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <line x1="310" y1="170" x2="310" y2="230"/>
         <line x1="56" y1="182" x2="330" y2="182"/>
       </g>
-      <!-- 朱迪背影 -->
-      <g>
-        <circle cx="150" cy="212" r="4.5" fill="#EDEFF4"/>
-        <ellipse cx="164" cy="212" rx="15" ry="18" fill="#2B3556"/>
-        <circle cx="164" cy="188" r="11" fill="#A6ABBB"/>
-        <ellipse cx="158" cy="172" rx="4.6" ry="13" transform="rotate(-8 158 172)" fill="#A6ABBB"/>
-        <ellipse cx="170" cy="171" rx="4.6" ry="13" transform="rotate(8 170 171)" fill="#A6ABBB"/>
-        <!-- 手臂搭在栏杆上 -->
-        <path d="M172 198 Q182 190 187 184" stroke="#B8C6E4" stroke-width="6.5" fill="none" stroke-linecap="round"/>
-        <circle cx="188" cy="183" r="3.5" fill="#A6ABBB"/>
-      </g>
+      <!-- 朱迪背影，手臂搭在栏杆上 -->
+      <g data-character="judy" transform="translate(136.25 151) scale(.37)" data-view="back" data-hands="hidden"></g>
+      <path d="M173 204 Q181 192 187 184 M156 204 Q151 212 155 218" stroke="#B8C6E4" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M185 181 Q182 183 185 186 Q189 188 192 183 Q190 180 185 181Z M153 215 Q149 218 153 221 Q157 223 160 219 Q158 215 153 215Z" fill="#A6ABBB"/>
       <!-- 尼克背影 -->
-      <g>
-        <ellipse cx="206" cy="214" rx="17" ry="19" fill="#B3C28E"/>
-        <circle cx="206" cy="188" r="12" fill="#DB6E38"/>
-        <path d="M200 180 L196 166 L208 178 Z" fill="#DB6E38"/>
-        <path d="M212 178 L220 164 L207 177 Z" fill="#DB6E38"/>
-        <path d="M221 218 Q235 214 240 202 Q244 214 235 222 Z" fill="#DB6E38"/>
-        <ellipse cx="238" cy="204" rx="4.5" ry="4" fill="#F2E3C8"/>
-      </g>
+      <g data-character="nick" transform="translate(170.7 144) scale(.42)" data-view="back"></g>
     </svg>
   </div>
 </section>
@@ -607,16 +502,12 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <div class="sub">“领导板起脸。”</div>
         <div class="illus">
           <svg viewBox="0 0 120 90" aria-hidden="true">
-            <circle cx="60" cy="40" r="22" fill="#DB6E38"/>
-            <path d="M46 26 L40 8 L58 22 Z" fill="#DB6E38"/>
-            <path d="M74 24 L84 6 L64 20 Z" fill="#DB6E38"/>
+            <!-- 剧本内的尼克扮凶头像也使用同一母版 -->
+            <g data-character="nick" transform="translate(9.6 -20) scale(.6)" data-part="head" data-expression="stern"></g>
             <g fill="none" stroke="#5c4632" stroke-width="2">
-              <circle cx="53" cy="38" r="5"/><circle cx="67" cy="38" r="5"/>
+              <circle cx="48.6" cy="40" r="6"/><circle cx="67.8" cy="39.5" r="6"/>
+              <path d="M54.6 39.8 L61.8 39.7"/>
             </g>
-            <circle cx="53" cy="38" r="2" fill="#2E2016"/>
-            <circle cx="67" cy="38" r="2" fill="#2E2016"/>
-            <path d="M46 28 L56 32 M74 28 L64 32" stroke="#8A4A26" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M54 52 Q60 49 66 52 Q63 56 60 56.4 Q57 56 54 52 Z" fill="#4E3430"/>
           </svg>
         </div>
       </div>
@@ -660,42 +551,18 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
       <!-- 沙发 -->
       <rect x="86" y="160" width="210" height="52" rx="14" fill="#3d5a5e"/>
       <rect x="94" y="148" width="194" height="34" rx="12" fill="#47696e"/>
-      <!-- 摊着的朱迪 -->
-      <g>
-        <circle cx="134" cy="192" r="7" fill="#EDEFF4"/>
-        <ellipse cx="152" cy="188" rx="21" ry="25" fill="#2B3556"/>
-        <!-- 放松后靠的耳朵 -->
-        <path d="M143 148 Q131 154 129 172" stroke="#A6ABBB" stroke-width="11" fill="none" stroke-linecap="round"/>
-        <path d="M143 152 Q134 158 132 168" stroke="#E9BCCF" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-        <path d="M161 148 Q173 156 175 174" stroke="#A6ABBB" stroke-width="11" fill="none" stroke-linecap="round"/>
-        <path d="M160 152 Q171 158 172 170" stroke="#E9BCCF" stroke-width="4.5" fill="none" stroke-linecap="round"/>
-        <g transform="rotate(14 152 158)">
-          <ellipse cx="152" cy="158" rx="17" ry="15.5" fill="#A6ABBB"/>
-          <ellipse cx="152" cy="164" rx="11" ry="8" fill="#CDD1DC"/>
-          <!-- 眯眯笑眼 -->
-          <path d="M142 157 Q146.5 160.5 151 157" stroke="#4A5060" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-          <path d="M155 157 Q159.5 160.5 164 157" stroke="#4A5060" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-          <path d="M148 172 Q152 174.6 156 172" stroke="#5A6070" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-        </g>
+      <!-- 摊着的朱迪：靠向沙发、垂耳闭目 -->
+      <g transform="rotate(12 152 188)">
+        <g data-character="judy" transform="translate(114.5 104) scale(.5)" data-pose="sit" data-expression="sleepy" data-ears="droop"></g>
       </g>
-      <!-- 摊着的尼克 -->
-      <g>
-        <ellipse cx="232" cy="188" rx="23" ry="23" fill="#B3C28E"/>
-        <path d="M226 170 L232 180 L238 170 Z" fill="#F2E3C8"/>
-        <path d="M230 178 L234 178 L235.5 194 L232 197 L228.5 194 Z" fill="#2E3A5C"/>
-        <circle cx="232" cy="162" r="18" fill="#DB6E38"/>
-        <path d="M222 152 L217 136 L231 148 Z" fill="#DB6E38"/>
-        <path d="M243 150 L251 134 L237 147 Z" fill="#DB6E38"/>
-        <path d="M221 155 L215 140 L229 151 Z" fill="#4A2C1C"/>
-        <path d="M244 153 L252 137 L238 150 Z" fill="#4A2C1C"/>
-        <!-- 松弛闭目 -->
-        <path d="M220 158 A5 5 0 0 0 230 158 Z" fill="#6E9E55"/>
-        <path d="M234 158 A5 5 0 0 0 244 158 Z" fill="#6E9E55"/>
-        <path d="M226 168 Q232 170.5 238 168" stroke="#4E3430" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-        <!-- 搭在沙发背的手 -->
-        <path d="M252 172 Q260 182 256 194" stroke="#B3C28E" stroke-width="8" fill="none" stroke-linecap="round"/>
-        <circle cx="255" cy="196" r="4.6" fill="#DB6E38"/>
-      </g>
+      <!-- 摊着的尼克：松弛闭目，手臂搭在沙发背 -->
+      <g data-character="nick" transform="translate(190 111) scale(.5)" data-pose="sit" data-expression="sleepy" data-hands="hidden" data-tail="hidden"></g>
+      <!-- 右掌搁高在沙发背，左掌放松下垂，避免与下方尾巴视觉相连 -->
+      <path d="M245 184 Q252 178 259 181 M216 184 Q207 183 205 190" stroke="#B3C28E" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M261 183 Q264 187 260 190 M205 193 Q205 201 213 202" stroke="#DB6E38" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <path d="M257 182 Q260 184 263 181 M202 190 Q205 193 208 190" stroke="#98A873" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="260" cy="190" rx="3.6" ry="3.2" fill="#DB6E38"/>
+      <ellipse cx="213" cy="202" rx="3.6" ry="3.2" fill="#DB6E38"/>
       <!-- 中间那杯大的热可可 -->
       <g>
         <rect x="186" y="216" width="26" height="19" rx="3.5" fill="#c98d5f"/>
@@ -704,7 +571,8 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
         <path class="steam" d="M203 211 q3 -5 0 -9" stroke="#ece5d3" stroke-width="1.2" fill="none" stroke-linecap="round" style="animation-delay:1.6s"/>
       </g>
       <!-- 尾巴从沙发后垂下来 -->
-      <path d="M296 200 Q318 208 326 192 Q332 208 316 218 Q298 220 292 212 Z" fill="#DB6E38"/>
+      <path d="M251 201 C275 205 301 216 318 205 Q325 200 326 192 C335 210 320 223 305 221 C282 219 265 214 250 211Z" fill="#DB6E38"/>
+      <path d="M317 205 Q325 200 326 192 Q332 203 326 212 L320 211 L322 216 L314 214Z" fill="#F2E3C8"/>
     </svg>
   </div>
 </section>
@@ -761,6 +629,7 @@ footer a{color:#8a7360;text-decoration:none;letter-spacing:.3em;font-size:12px;m
 </footer>
 </main>
 
+<script src="../assets/characters.js"></script>
 <script src="../assets/story.js"></script>
 <script>
 /* 本页专属：翻剧本 —— 点一下翻一页，翻到最后的空白页 */
