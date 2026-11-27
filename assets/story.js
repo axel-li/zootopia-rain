@@ -132,6 +132,18 @@ window.ZStory=(function(){
 
       function playChord(ci,base){
         var c=cfg.chords[ci],style=cfg.style||"lullaby";
+        if(style==="theme"){
+          /* 原创主题：每小节四拍，轻伴奏托住固定旋律；at/dur 均以拍计。 */
+          var beat=(cfg.tempo||4800)/4000;
+          key(c.bass,base,3.6,0.042);
+          for(var a=0;a<3;a++){
+            key(c.notes[a],base+(0.5+a)*beat,(2-a*0.2)*beat,0.026-a*0.002);
+          }
+          (c.melody||[]).forEach(function(n){
+            key(n.note,base+n.at*beat,n.dur*beat,n.vol||0.045);
+          });
+          return;
+        }
         key(c.bass,base,3.6,0.06);
         if(style==="sparse"){
           /* 晚安式：几乎齐奏的长音，偶尔一颗高音星 */
